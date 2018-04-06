@@ -115,7 +115,7 @@ Application contains many features
 <img src="">
 
   
-* Forgot Password Feature:
+<b>Forgot Password Feature:</b>
 
     • It redirects to PasswordRecovery.java activity using Intent to reset and update password
 
