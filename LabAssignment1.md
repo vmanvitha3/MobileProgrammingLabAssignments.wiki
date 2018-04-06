@@ -5,10 +5,7 @@
 
 ***
 
-
-
 <b>Objective:</b>
-
 
 To create an android application, which does the following:
 
@@ -16,10 +13,7 @@ To create an android application, which does the following:
         * SignUp
 
 
-
-
-****Features:
-
+<b>Features:</b>
 
 Application contains many features
 
@@ -33,7 +27,7 @@ Application contains many features
 
 * When user clicks on SignUp button, he can register and login to homepage.
 
-****Steps:
+<b>Steps:</b>
 
 1. Add Internet permission in the AndroidManifest.xml file.
 
@@ -45,22 +39,22 @@ Application contains many features
         * SignUp button
 
 
-****Input/output Screenshots:
+<b>Input/output Screenshots:</b>
 
  
 <img src="">
 
 
-****SignUp:
+<b>SignUp:</b>
 
 * When user clicks on SignUp button, it redirects to RegisterAccountActivity.java page which lets user register by entering name, email, username and password.
 
-****Input/output Screenshots:
+<b>Input/output Screenshots:</b>
 
 <img src="">
 
 
-****SignIn:
+<b>SignIn:</b>
 
     * When user clicks on SignIn button, he can perform 3 actions.
     * Manual login
@@ -68,7 +62,7 @@ Application contains many features
     * Reset Password using Forgot Password button
 
 
-****Manual Login:
+<b>Manual Login:</b>
     • Create EditText controls in xml file and get references to them using Id’s.
 
     • When user tries to login,
@@ -80,14 +74,14 @@ Application contains many features
     • If both username and password is not null, it redirects to HomeActivity.java page using Intent.
 
 
-****Input/output Screenshots:
+<b>Input/output Screenshots:</b>
 
  
 <img src="">
 
 
 
-****Social Login:
+<b>Social Login:</b>
 
        • Add an activity for Facebook using meta-data in AndroidManifest.xml
 
@@ -96,7 +90,7 @@ Application contains many features
              <string name="facebook_app_id">177712182950424</string>
 	
 
-****Input/output Screenshots:
+<b>Input/output Screenshots:</b>
 
  <img src="">
 
@@ -116,7 +110,7 @@ Application contains many features
 
 • Then we access data from JSON object using user id and store user details in a Bundle and send it to HomeActivity.java using Intent and putExtra()
 
-****Input/output Screenshots:
+<b>Input/output Screenshots:</b>
 
 <img src="">
 
@@ -128,13 +122,13 @@ Application contains many features
             Intent createNewPassword = new Intent(LoginPageActivity.this, PasswordRecovery.class);
             startActivity(createNewPassword);
 
-****Input/output Screenshots:
+<b>Input/output Screenshots:</b>
 
  
 <img src="">
 
 
-****Home Page:
+<b>Home Page:</b>
 
 • It prints details of user like first and last name, profile picture and email id which is received from previous activity.
 • It has a hamburger icon which is created using navigation drawer layout.
@@ -148,7 +142,7 @@ Application contains many features
                  android:title="Home">
              </item>
 
-****Input/output Screenshots:
+<b>Input/output Screenshots:</b>
 
  
 <img src="">
@@ -165,18 +159,18 @@ Application contains many features
 • We check if the id of item matches with respective button then we perform action by redirecting the current activity to user requested activity
 
         
-****Help Page:
+<b>Help Page:</b>
 
     • Used webview to display support page URL
  
 
-****Input/output Screenshots:
+<b>Input/output Screenshots:</b>
  
 
 <img src="Help.img">
 
 
-****Settings Page:
+<b>Settings Page:</b>
 
     • Used SwitchCompat widget in the xml file
     • Initially we set all switches to false (their states). We use listener to check for events on switches. Whenever there’s an event on switch we change their value and apply changes.
@@ -185,7 +179,7 @@ Application contains many features
 <img src="settingscode.img">
 
 
-****Input/output Screenshots:
+<b>Input/output Screenshots:</b>
  
 
 <img src="settings.img">
@@ -208,13 +202,13 @@ __Logout
         Intent redirectLogOut=new Intent(LogOutActivity.this, HomeActivity.class);
         startActivity(redirectLogOut);
 
-****Input/output Screenshots:
+<b>Input/output Screenshots:</b>
 
 
 <img src="logout.img">
  
 
-****Configurations:
+<b>Configurations:</b>
 
 
 * Android studio with jdk need to be installed in pc
@@ -226,14 +220,14 @@ __Logout
 * Add Internet permissions to the manifest file
 
 
-****Limitations:
+<b>Limitations:</b>
 
 
 * It doesn’t check for email address format when user types email address which can be implemented (but not mentioned in requirements) 
 * When user press back button to go back to homepage it cannot print image, email, first and last name of user. All details are lost if user moves to different activity and tries to come back to homepage. And sometimes Facebook profile pic is not loading.
 
 
-****References:
+<b>References:</b>
 
 
 * https://developers.facebook.com/docs/facebook-login/android
