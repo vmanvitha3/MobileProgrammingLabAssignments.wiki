@@ -7,7 +7,7 @@
 
 
 
-****Objective:
+<b>Objective:</b>
 
 
 To create an android application, which does the following:
