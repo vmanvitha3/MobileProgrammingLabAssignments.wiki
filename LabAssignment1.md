@@ -117,6 +117,9 @@ Application contains many features
 <img src="https://github.com/vmanvitha3/MobileProgrammingLabAssignments/blob/master/Lab1/Documentation/FBSuccessfulLogin.PNG">
 
 
+<img src="https://github.com/vmanvitha3/MobileProgrammingLabAssignments/blob/master/Lab1/Documentation/HomePage.PNG">
+
+
 <b>Forgot Password Feature:</b>
 
     • It redirects to PasswordRecovery.java activity using Intent to reset and update password
