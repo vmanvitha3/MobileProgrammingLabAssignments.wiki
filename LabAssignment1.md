@@ -42,7 +42,7 @@ Application contains many features
 <b>Input/output Screenshots:</b>
 
  
-<img src="">
+<img src="https://github.com/vmanvitha3/MobileProgrammingLabAssignments/blob/master/Lab1/Documentation/MainActivity.PNG">
 
 
 <b>SignUp:</b>
@@ -51,7 +51,7 @@ Application contains many features
 
 <b>Input/output Screenshots:</b>
 
-<img src="">
+<img src="https://github.com/vmanvitha3/MobileProgrammingLabAssignments/blob/master/Lab1/Documentation/RegisterAccWithDetails.PNG">
 
 
 <b>SignIn:</b>
@@ -77,7 +77,7 @@ Application contains many features
 <b>Input/output Screenshots:</b>
 
  
-<img src="">
+<img src="https://github.com/vmanvitha3/MobileProgrammingLabAssignments/blob/master/Lab1/Documentation/ManualLogin.PNG">
 
 
 
@@ -92,7 +92,9 @@ Application contains many features
 
 <b>Input/output Screenshots:</b>
 
- <img src="">
+
+ <img src="https://github.com/vmanvitha3/MobileProgrammingLabAssignments/blob/master/Lab1/Documentation/AppIDHashKey.PNG">
+
 
 • Using Facebook widgets in xml layout file we create a login button for facebook
 • We initialize using Facebook SDK
@@ -112,9 +114,9 @@ Application contains many features
 
 <b>Input/output Screenshots:</b>
 
-<img src="">
+<img src="https://github.com/vmanvitha3/MobileProgrammingLabAssignments/blob/master/Lab1/Documentation/FBSuccessfulLogin.PNG">
 
-  
+
 <b>Forgot Password Feature:</b>
 
     • It redirects to PasswordRecovery.java activity using Intent to reset and update password
@@ -125,7 +127,7 @@ Application contains many features
 <b>Input/output Screenshots:</b>
 
  
-<img src="">
+<img src="https://github.com/vmanvitha3/MobileProgrammingLabAssignments/blob/master/Lab1/Documentation/ForgotPasswordFeature.PNG">
 
 
 <b>Home Page:</b>
@@ -145,7 +147,7 @@ Application contains many features
 <b>Input/output Screenshots:</b>
 
  
-<img src="">
+<img src="https://github.com/vmanvitha3/MobileProgrammingLabAssignments/blob/master/Lab1/Documentation/DrawerLayout.PNG">
  
 
 • We create ActionBarDrawerToggle() instance to perform open and close actions 
@@ -167,7 +169,7 @@ Application contains many features
 <b>Input/output Screenshots:</b>
  
 
-<img src="Help.img">
+<img src="https://github.com/vmanvitha3/MobileProgrammingLabAssignments/blob/master/Lab1/Documentation/Help.PNG">
 
 
 <b>Settings Page:</b>
@@ -182,7 +184,7 @@ Application contains many features
 <b>Input/output Screenshots:</b>
  
 
-<img src="settings.img">
+<img src="https://github.com/vmanvitha3/MobileProgrammingLabAssignments/blob/master/Lab1/Documentation/Settings.PNG">
 
 
 __Logout Page:
@@ -205,7 +207,7 @@ __Logout
 <b>Input/output Screenshots:</b>
 
 
-<img src="logout.img">
+<img src="https://github.com/vmanvitha3/MobileProgrammingLabAssignments/blob/master/Lab1/Documentation/LogOutPage.PNG">
  
 
 <b>Configurations:</b>
