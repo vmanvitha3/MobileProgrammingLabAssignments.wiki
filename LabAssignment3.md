@@ -14,8 +14,11 @@ To create an android application which helps for TOEFL exam preparation.
 **Features:**
 
 * This application integrates the following features together.
+
     •	Speech to text
+
     •	Text to speech
+
     •	SQLite
 * It also contains questions related to few general topics using which user can store his responses for future reference using SQLite.
 
