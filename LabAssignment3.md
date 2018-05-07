@@ -2,7 +2,7 @@
 
 ### Source Code:
 
-<a href= "https://github.com/vmanvitha3/MobileProgrammingLabAssignments/tree/master/Lab3">Click here</a>
+<a href= "https://github.com/vmanvitha3/MobileProgrammingLabAssignments/tree/master/Lab3/Source/Lab3Assignment">Click here</a>
 
 ***
 
